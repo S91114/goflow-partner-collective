@@ -871,17 +871,6 @@ export const OFFERS: Offer[] = [
       "Mathis Marketplace gives home and furniture sellers a direct route to its online audience. Goflow can help package your catalog and integration readiness for the marketplace team.",
   }),
   retailOpportunity({
-    id: "costco-next",
-    name: "Costco Next",
-    website: "https://www.costco.com/costco-next-menu.html",
-    logo: "/logos/costco.svg",
-    logoLayout: "wide",
-    tags: ["Home", "Electronics", "Lifestyle"],
-    brand: "#E31837",
-    description:
-      "Costco Next connects Costco members to select brands for direct purchase at a Costco member value. Goflow will assess whether your brand belongs in a Costco supplier conversation.",
-  }),
-  retailOpportunity({
     id: "menards",
     name: "Menards",
     website: "https://www.menards.com/forms/supplier/supplier.html",
